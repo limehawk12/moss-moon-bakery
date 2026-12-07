@@ -261,6 +261,12 @@ h2 {
   transform: scale(-1, -1);
 }
 
+/* December menu berry cuts are already top-right / bottom-left; do not flip. */
+.vine-tr.berry,
+.vine-bl.berry {
+  transform: none;
+}
+
 .ornament {
   display: flex;
   align-items: center;
@@ -429,6 +435,11 @@ h2 {
 }
 
 .icon-truffle {
+  width: 3.6rem;
+  height: auto;
+}
+
+.icon-cranberries {
   width: 3.6rem;
   height: auto;
 }

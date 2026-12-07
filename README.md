@@ -8,7 +8,7 @@ Live: https://limehawk12.github.io/moss-moon-bakery/
 
 - One static page: logo, Tara’s welcome, pop-ups, the December Menu (wording as printed on their menu, with no prices), a photo gallery, and Call / Email / Facebook contact.
 - No hero section, no new logo, no online ordering or payments, no sound, and no custom domain.
-- Art is Game Art Director's cutouts, style A ink icons, and gallery in `assets/v2/`, plus a smaller footer lockup at `assets/v3/logo-card-800.webp`. Cookie, truffle, loaf, and moon-badge icons are used on matching December menu sections.
+- Art is Game Art Director's cutouts, style A ink icons, and gallery in `assets/v2/`. The header uses the sharper December `logo.webp` cut; the footer uses `logo-card-cream.webp` on the green band. December menu sections use the matching food icons, with berry-branch corners on the menu card.
 
 ## Local
 
