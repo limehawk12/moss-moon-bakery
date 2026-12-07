@@ -1,16 +1,14 @@
 /* Moss & Moon Bakery mock site v0.1
-   Cream, ink, and forest green from their Fall Menu and brand card.
-   Logo, ink icons, and dividers are typography placeholders until
-   Game Art Director's cutouts are ready. */
+   Colors and cutouts from Game Art Director (assets/v2/). */
 
 :root {
-  --cream: #FBF6F4;
+  --cream: #FDF9F5;
   --cream-deep: #F3EBE6;
-  --ink: #1A1A1A;
+  --ink: #000000;
   --forest: #3B483C;
   --forest-deep: #2E3930;
-  --muted: #4A524B;
-  --line: rgba(26, 26, 26, 0.18);
+  --muted: #3E463F;
+  --line: rgba(0, 0, 0, 0.18);
   --serif: "Playfair Display", "Palatino Linotype", Palatino, "Times New Roman", serif;
   --script: "Great Vibes", "Snell Roundhand", "Apple Chancery", cursive;
   --max: 42rem;
@@ -58,6 +56,18 @@ a:focus-visible,
   outline-offset: 3px;
 }
 
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 .skip {
   position: absolute;
   left: var(--gutter);
@@ -81,48 +91,20 @@ a:focus-visible,
   width: min(var(--max-wide), calc(100% - 2 * var(--gutter)));
 }
 
-/* Wordmark — typography stand-in for their logo, not a new mark */
+/* Header — GAD menu logo, black ink on cream */
 .masthead {
-  padding: 2.25rem var(--gutter) 1.25rem;
+  padding: 1.6rem var(--gutter) 1.15rem;
   text-align: center;
 }
 
-.wordmark h1 {
-  margin: 0;
-  font-family: var(--serif);
-  font-weight: 700;
-  font-size: clamp(2.35rem, 10vw, 4.1rem);
-  line-height: 0.95;
-  letter-spacing: -0.02em;
-}
-
-.wordmark-sub {
-  margin: 0.45rem 0 0;
-  font-size: 0.78rem;
-  font-weight: 500;
-  letter-spacing: 0.42em;
-  text-indent: 0.42em;
-  text-transform: uppercase;
-  color: var(--ink);
-}
-
-.ornament {
+.wordmark {
   display: flex;
-  align-items: center;
   justify-content: center;
-  gap: 0.55rem;
-  margin: 0 0 0.35rem;
-  color: var(--ink);
-  line-height: 1;
 }
 
-.ornament .moon,
-.divider .moon {
-  font-size: 1.55rem;
-}
-
-.ornament .star {
-  font-size: 0.7rem;
+.logo-menu {
+  width: min(26rem, 100%);
+  height: auto;
 }
 
 .nav {
@@ -130,7 +112,7 @@ a:focus-visible,
   flex-wrap: wrap;
   justify-content: center;
   gap: 0.35rem 1rem;
-  margin-top: 1.35rem;
+  margin-top: 1.2rem;
 }
 
 .nav a {
@@ -172,19 +154,14 @@ h2 {
 .divider {
   display: flex;
   align-items: center;
-  gap: 0.85rem;
-  width: min(18rem, calc(100% - 2 * var(--gutter)));
-  margin: 1.75rem auto;
-  color: var(--ink);
+  justify-content: center;
+  width: min(36rem, calc(100% - 2 * var(--gutter)));
+  margin: 1.6rem auto;
 }
 
-.divider::before,
-.divider::after {
-  content: "";
-  flex: 1;
-  height: 1px;
-  background: var(--ink);
-  opacity: 0.28;
+.divider img {
+  width: 100%;
+  height: auto;
 }
 
 /* Pop-ups */
@@ -213,9 +190,63 @@ h2 {
   color: var(--muted);
 }
 
-/* Menu — follows the Fall Menu card */
+/* Menu — style A corner-vine frame, food icons, divider-vine */
 .menu-wrap {
+  position: relative;
   text-align: center;
+  padding: 1.6rem 0.7rem 1.4rem;
+}
+
+.menu-inner {
+  position: relative;
+  z-index: 1;
+}
+
+.vine {
+  position: absolute;
+  width: min(4.6rem, 24%);
+  height: auto;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.vine-tl {
+  top: 0;
+  left: 0;
+}
+
+.vine-tr {
+  top: 0;
+  right: 0;
+  transform: scaleX(-1);
+}
+
+.vine-bl {
+  bottom: 0;
+  left: 0;
+  transform: scaleY(-1);
+}
+
+.vine-br {
+  bottom: 0;
+  right: 0;
+  transform: scale(-1, -1);
+}
+
+.ornament {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 0 0.15rem;
+}
+
+.moon-stars {
+  width: min(8.5rem, 60%);
+  height: auto;
+}
+
+.moon-stars-sm {
+  width: min(5.5rem, 45%);
 }
 
 .script-title {
@@ -238,7 +269,7 @@ h2 {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 0.55rem;
+  gap: 0.45rem;
   margin: 1.85rem 0 0.95rem;
   font-size: 0.82rem;
   font-weight: 700;
@@ -246,10 +277,10 @@ h2 {
   text-transform: uppercase;
 }
 
-.menu-head span {
-  font-size: 0.95rem;
-  letter-spacing: 0;
-  font-weight: 400;
+.menu-head .menu-icon {
+  width: 3.5rem;
+  height: auto;
+  flex: 0 0 auto;
 }
 
 .pies {
@@ -336,8 +367,26 @@ h2 {
   max-width: 28rem;
 }
 
+.special-marks {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  margin: 0 0 0.35rem;
+}
+
+.badge-moon {
+  width: 4.6rem;
+  height: auto;
+}
+
+.icon-truffle {
+  width: 3.6rem;
+  height: auto;
+}
+
 .special-head {
-  margin-top: 0;
+  margin-top: 0.15rem;
 }
 
 .script-item {
@@ -348,7 +397,7 @@ h2 {
   margin-bottom: 0.35rem;
 }
 
-/* Gallery — no captions */
+/* Gallery — thumbs in the grid, full image on tap, no captions */
 .gallery {
   list-style: none;
   margin: 0;
@@ -357,6 +406,22 @@ h2 {
   grid-template-columns: 1fr 1fr;
   gap: 0.55rem;
 }
+
+.gallery a {
+  display: block;
+  color: inherit;
+}
+
+.gallery a:focus-visible {
+  outline-offset: 2px;
+}
+
+.gallery li:last-child {
+  grid-column: 1 / -1;
+  justify-self: center;
+  width: calc((100% - 0.55rem) / 2);
+}
+
 
 .gallery img {
   width: 100%;
@@ -433,16 +498,28 @@ h2 {
   color: var(--muted);
 }
 
+/* Green footer band with the cream card lockup */
 .site-footer {
-  padding: 1.3rem 0 1.8rem;
-  border-top: 1px solid var(--line);
+  padding: 2rem 0 1.7rem;
+  background: var(--forest);
+  color: var(--cream);
   text-align: center;
   font-size: 0.88rem;
-  color: var(--muted);
+}
+
+.footer-brand {
+  margin-bottom: 1.15rem;
+}
+
+.logo-card {
+  width: min(22rem, 92%);
+  height: auto;
+  margin-inline: auto;
 }
 
 .site-footer p {
   margin: 0;
+  color: rgba(253, 249, 245, 0.88);
 }
 
 @media (min-width: 640px) {
@@ -466,6 +543,24 @@ h2 {
     grid-template-columns: 1fr 1fr 1fr;
     gap: 0.75rem;
   }
+
+  .gallery li:last-child {
+    grid-column: auto;
+    justify-self: auto;
+    width: auto;
+  }
+
+  .menu-wrap {
+    padding: 2.1rem 1.4rem 1.8rem;
+  }
+
+  .vine {
+    width: min(6.1rem, 20%);
+  }
+
+  .menu-head .menu-icon {
+    width: 4rem;
+  }
 }
 
 @media (min-width: 1024px) {
@@ -474,6 +569,20 @@ h2 {
   }
 
   .masthead {
-    padding-top: 3rem;
+    padding-top: 2.4rem;
+  }
+
+  .gallery {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+
+  .gallery li:last-child {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc((100% - 2.25rem) / 4);
+  }
+
+  .vine {
+    width: 7.6rem;
   }
 }
