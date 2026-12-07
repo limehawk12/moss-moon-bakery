@@ -143,12 +143,40 @@ h2 {
   text-align: center;
 }
 
-#about p,
 .lede {
   margin: 0 auto;
   max-width: 36rem;
   text-align: center;
   color: var(--muted);
+}
+
+.welcome .wrap {
+  max-width: 36rem;
+}
+
+.welcome p {
+  margin: 0 0 1rem;
+  text-align: left;
+  color: var(--muted);
+}
+
+.expect-title {
+  margin: 1.5rem 0 0.55rem;
+  font-family: var(--serif);
+  font-size: 1.12rem;
+  font-weight: 700;
+  text-align: left;
+}
+
+.expect {
+  margin: 0 0 1.35rem;
+  padding-left: 1.2rem;
+  text-align: left;
+  color: var(--muted);
+}
+
+.expect li {
+  margin: 0.28rem 0;
 }
 
 .divider {
@@ -354,6 +382,26 @@ h2 {
   color: var(--ink);
 }
 
+.box-note {
+  margin: -0.45rem 0 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.82rem;
+}
+
+.size-line,
+.flight-note {
+  margin: 0.35rem 0 0;
+  font-style: italic;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.flight {
+  margin-top: 1.15rem;
+}
+
 .dot {
   padding: 0 0.2rem;
   opacity: 0.7;
@@ -439,6 +487,21 @@ h2 {
 
 .section-contact .lede {
   margin-bottom: 1.25rem;
+}
+
+.contact-details {
+  margin: 1rem 0 0;
+  font-size: 0.98rem;
+}
+
+.contact-details a {
+  color: var(--forest);
+  text-decoration: none;
+}
+
+.contact-details a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
 }
 
 .btn-row {

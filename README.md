@@ -4,11 +4,11 @@ A one-page mock site / design sample for [Moss & Moon Bakery](https://www.facebo
 
 Live: https://limehawk12.github.io/moss-moon-bakery/
 
-## v0.1
+## v1.0
 
-- One static page: logo, about, pop-ups, the Fall Menu (wording and prices as printed on their menu), a photo gallery, and Facebook / placeholder contact buttons.
+- One static page: logo, Tara’s welcome, pop-ups, the December Menu (wording as printed on their menu, with no prices), a photo gallery, and Call / Email / Facebook contact.
 - No hero section, no new logo, no online ordering or payments, no sound, and no custom domain.
-- Art is Game Art Director's cutouts, style A ink icons, and gallery in `assets/v2/`: the Fall Menu wordmark at the top, corner-vine on the menu frame, divider-vine between sections, food icons beside menu headings, truffle and moon badge on the November special, the cream card lockup in a green footer band, and 17 gallery photos (thumbs in the grid, full image on tap).
+- Art is Game Art Director's cutouts, style A ink icons, and gallery in `assets/v2/`, plus a smaller footer lockup at `assets/v3/logo-card-800.webp`. Cookie, truffle, loaf, and moon-badge icons are used on matching December menu sections.
 
 ## Local
 
